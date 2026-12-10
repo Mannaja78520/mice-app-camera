@@ -1,0 +1,15 @@
+{
+  "id": "camera",
+  "kind": "app",
+  "entry": "index.html",
+  "name": "Cameras",
+  "blurb": "ดูกล้องทุกตัวในที่เดียว ทั้งกล้องบนบอร์ด กล้อง USB และกล้องเครือข่าย แชร์ให้หลายหน้าจอพร้อมกัน",
+  "icon": "📷",
+  "image": "/img/apps/camera.webp",
+  "order": 15,
+  "help": "camera",
+  "alonePort": 8653,
+  "caps": [
+    "camera"
+  ]
+}
